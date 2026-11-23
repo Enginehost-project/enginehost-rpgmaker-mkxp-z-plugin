@@ -74,7 +74,7 @@ nothing before and still opens nothing until such a binding exists. This closes 
 
 ## 32-bit engines only on request, never published (2026-10-30)
 
-Official mkxp-z cores ship arm64-v8a and x86_64 only (Droidtop/tracker#646). For someone who needs a
+Official mkxp-z cores ship arm64-v8a and x86_64 only (mytop-project/tracker#646). For someone who needs a
 32-bit engine, the owner kept a way to build one: dispatch `android-plugin.yml` on the line with
 `include_32_bit` on. CI then cross-compiles the armeabi-v7a support libraries and Ruby runtimes as
 well, and gradle adds the ABI (`-Penginehost32Bit=true`). `verify-apk-native.sh` checks the
@@ -84,7 +84,7 @@ libraries in any case. x86 is not built: no device behind it ever needed it.
 
 ## Branches
 
-A core has only these branches (Droidtop/tracker#324, the owner, 2026-11-05):
+A core has only these branches (mytop-project/tracker#324, the owner, 2026-11-05):
 
 - `upstream-sync` follows upstream mkxp-z (`mkxp-z/mkxp-z`). The daily `sync-upstream` workflow
   (on `plugin-core`) merges upstream's `dev` into it; nothing of ours is developed there.
